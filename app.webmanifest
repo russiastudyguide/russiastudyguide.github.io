@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Russia Study Guide by Basit",
+  "short_name": "Russia Guide",
+  "description": "Free places, real costs, papers and a scam check for students who want to study in Russia. By Abdul Basit.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#dfe9f4",
+  "theme_color": "#a9bdd6",
+  "categories": ["education", "travel"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
